@@ -12,11 +12,11 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 8cb935c63a86ca3e5fb38758edd5bb8ec44dccdd
+      ref: 2ed882ffe33ab4bcba08c23fdb9014c1372e87d3
   masa_motoru:
     git:
       url: https://github.com/taktemurr-ops/masa-motoru
-      ref: ac16875ef09951e5967719a15e5a89a3ad912555
+      ref: 1cc6235c0f72ae8cded6eb59655c7d0b12aef3d5
 
 dev_dependencies:
   flutter_test:
