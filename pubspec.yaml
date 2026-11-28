@@ -16,7 +16,7 @@ dependencies:
   masa_motoru:
     git:
       url: https://github.com/taktemurr-ops/masa-motoru
-      ref: f5987d6eb4c1be3f2ad4ce428a9a5bdfc489b0f7
+      ref: ac16875ef09951e5967719a15e5a89a3ad912555
 
 dev_dependencies:
   flutter_test:
